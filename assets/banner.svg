@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="900" height="300" rx="24" fill="#192d30"/>
+<text x="54" y="106" fill="#eedec2" font-family="sans-serif" font-weight="bold" font-size="54">Tile Drift</text>
+<text x="56" y="152" fill="#c6d6c6" font-family="sans-serif" font-size="22">A small reversible puzzle</text>
+<text x="56" y="225" fill="#82b09e" font-family="monospace" font-size="20">RUST / OFFLINE / 15 TILES</text>
+<rect x="585" y="33" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="610.5" y="66" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">1</text>
+<rect x="644" y="33" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="669.5" y="66" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">2</text>
+<rect x="703" y="33" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="728.5" y="66" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">3</text>
+<rect x="762" y="33" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="787.5" y="66" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">4</text>
+<rect x="585" y="92" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="610.5" y="125" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">5</text>
+<rect x="644" y="92" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="669.5" y="125" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">6</text>
+<rect x="703" y="92" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="728.5" y="125" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">7</text>
+<rect x="762" y="92" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="787.5" y="125" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">8</text>
+<rect x="585" y="151" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="610.5" y="184" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">9</text>
+<rect x="644" y="151" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="669.5" y="184" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">10</text>
+<rect x="703" y="151" width="51" height="51" rx="9" fill="#2e4647"/>
+<rect x="762" y="151" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="787.5" y="184" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">12</text>
+<rect x="585" y="210" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="610.5" y="243" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">13</text>
+<rect x="644" y="210" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="669.5" y="243" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">14</text>
+<rect x="703" y="210" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="728.5" y="243" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">11</text>
+<rect x="762" y="210" width="51" height="51" rx="9" fill="#e8d2ac"/>
+<text x="787.5" y="243" fill="#243f3d" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="22">15</text>
+</svg>
